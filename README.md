@@ -1,1 +1,1 @@
-# CRM
+# Priority Smart CRM V12\n\n## התקנה מקומית\nnpm install\nnpm run dev\n\n## פריסה ל-Vercel\n1. תיצור פרויקט חדש ב-Vercel\n2. תעלה את התיקייה או את ה-ZIP אחרי חילוץ\n3. Vercel יזהה Vite\n4. תלחץ Deploy\n
